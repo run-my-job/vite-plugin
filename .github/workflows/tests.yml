@@ -1,20 +1,12 @@
 name: tests
 
-on:
-  push:
-    branches:
-      - main
-      - '*.x'
-  pull_request:
-  schedule:
-    - cron: '0 0 * * *'
-
+on: push
 env:
   LARAVEL_BYPASS_ENV_CHECK: 1
 
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     strategy:
       matrix:
